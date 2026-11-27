@@ -1,7 +1,6 @@
 # meeting-minutes
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-meeting-minutes)](https://pypi.org/project/trysac-meeting-minutes/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-meeting-minutes)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u098-meeting-minutes/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u098-meeting-minutes/actions/workflows/ci.yml)
 
 Turn meeting transcripts into validated minutes with a summary, decisions and action items with owner and due date, through an LLM port.
@@ -12,10 +11,12 @@ After a meeting someone must write the minutes. LLM summaries can invent owners,
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-meeting-minutes
+pip install "git+https://github.com/Trysac/u098-meeting-minutes"
 # or
-uv add trysac-meeting-minutes
+uv add "git+https://github.com/Trysac/u098-meeting-minutes"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
